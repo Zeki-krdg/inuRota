@@ -1,0 +1,42 @@
+# Git tarafından yok sayılacak dosya ve klasörler
+
+# Bağımlılıklar
+node_modules/
+
+# Expo derleme ve önbellek dosyaları
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Yerel (Native) imzalama ve geçici dosyalar
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro geliştirme sunucusu
+.metro-health-check*
+
+# Hata ayıklama günlükleri
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS sistem dosyaları
+.DS_Store
+*.pem
+
+# Yerel ortam değişkeni dosyaları (gizli anahtarlar Git'e gönderilmez)
+.env
+.env*.local
+
+# TypeScript önbelleği
+*.tsbuildinfo
+
+# Otomatik üretilen yerel klasörler
+/ios
+/android
